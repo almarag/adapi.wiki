@@ -4,6 +4,8 @@ This project aims to be a simple WebAPI to interact with Active Directory and LD
 
 * Installation
 * Setup guide
+  * Active Directory Configuration
+  * Authentication/authorization of Applications
 * Examples
   * Create User
   * Delete User
